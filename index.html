@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AJAN 摄影作品</title>
+
+    <!-- 预加载关键资源 -->
+    <link rel="preconnect" href="https://ogjonyjian.github.io" />
+    <link rel="dns-prefetch" href="https://ogjonyjian.github.io" />
+
+    <!-- 内联关键 CSS：防止首屏白屏，让渐变文字立即可见 -->
+    <style>
+      * { margin:0; padding:0; box-sizing:border-box; }
+      body { background:#0C0C0C; font-family:-apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif; }
+      #skeleton {
+        position:fixed; inset:0; z-index:9999; background:#0C0C0C;
+        display:flex; flex-direction:column; align-items:center; justify-content:center;
+        transition: opacity 0.3s ease-out;
+      }
+      .skel-brand {
+        font-size: clamp(3rem, 15vw, 120px);
+        font-weight: 900;
+        text-transform: uppercase;
+        letter-spacing: -0.02em;
+        background: linear-gradient(180deg, #FFFFFF 20%, #7B8A94 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        line-height: 1;
+        text-align: center;
+        animation: skel-pulse 1.5s ease-in-out infinite;
+      }
+      .skel-sub {
+        color: rgba(215,226,234,0.3);
+        font-size: clamp(0.75rem, 1.4vw, 1.25rem);
+        margin-top: 12px;
+        letter-spacing: 0.15em;
+        text-align: center;
+      }
+      @keyframes skel-pulse {
+        0%,100% { opacity: 0.85; }
+        50% { opacity: 1; }
+      }
+    </style>
+    <script type="module" crossorigin src="/assets/index-C3W-diuO.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/rolldown-runtime-DS2seoW7.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-motion-BU1nar51.js">
+    <link rel="modulepreload" crossorigin href="/assets/vendor-react-CyioGSSg.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DQSP0ZBJ.css">
+  </head>
+  <body>
+    <!-- 骨架屏：JS 加载前即刻显示品牌名 -->
+    <div id="skeleton">
+      <h1 class="skel-brand">AJIAN</h1>
+      <p class="skel-sub">用镜头记录时光的温度</p>
+    </div>
+
+    <div id="root"></div>
+  </body>
+</html>
